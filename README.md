@@ -1,0 +1,3 @@
+# Ai Seo Assistant
+
+<INSERT-YOUR-PLUGIN-DESCRIPTION-HERE>
